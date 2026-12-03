@@ -1,0 +1,48 @@
+ALIMENTOS DEL LITORAL S.A. - MANUAL DE BUENAS PRÁCTICAS DE MANUFACTURA (BPM)
+Documento ficticio para fines académicos.
+
+1. HIGIENE DEL PERSONAL
+- El lavado de manos dura como mínimo 20 segundos, con agua y jabón, y es obligatorio al ingresar a la planta, después de ir al baño y después de manipular residuos.
+- Está prohibido el uso de joyas, relojes y esmalte de uñas en áreas de producción.
+- El personal con síntomas de enfermedad (diarrea, fiebre, heridas infectadas) no puede manipular alimentos y debe avisar a su supervisor.
+- El uniforme se usa solo dentro de la planta y se cambia a diario.
+
+2. LIMPIEZA Y DESINFECCIÓN
+- Las superficies en contacto con alimentos se limpian y desinfectan al finalizar cada turno y ante cada cambio de producto.
+- La planilla de limpieza y desinfección la completa y firma el operario responsable de cada línea.
+- Los productos de limpieza se almacenan en el depósito identificado, nunca en el área de producción.
+
+3. RECEPCIÓN DE MATERIAS PRIMAS
+- Se verifica el estado del vehículo, el rótulo, la fecha de vencimiento y la temperatura de cada lote.
+- Refrigerados: hasta 5 °C. Congelados: -18 °C o menos.
+- Los lotes con temperatura fuera de rango o envases dañados se rechazan o se retienen hasta que Calidad decida.
+- Todo lote recibido se registra con su proveedor, fecha y número de lote.
+
+4. ALMACENAMIENTO
+- Se aplica el criterio PEPS (primero en entrar, primero en salir).
+- Los productos se almacenan sobre pallets o estantes, separados de las paredes y del piso.
+- Los alérgenos se almacenan identificados y separados del resto.
+
+5. CONTROL DE PLAGAS
+- El control de plagas está a cargo de una empresa habilitada, con visitas mensuales.
+- Cualquier presencia de plagas o signos de ellas se informa de inmediato al Responsable de Calidad.
+
+6. MANEJO DE ALÉRGENOS
+- Las líneas con alérgenos se identifican con cartelería visible.
+- Ante un cambio de producto con alérgenos, se realiza una limpieza específica y se registra.
+
+7. TRAZABILIDAD Y RETIRO DE PRODUCTO
+- Cada lote de producto terminado se identifica con un código que permite rastrear sus materias primas.
+- El retiro de producto del mercado solo lo autoriza la Gerencia con el Responsable de Calidad.
+
+8. NO CONFORMIDADES Y DESVÍOS
+- Todo desvío (producto sin rotular, temperatura fuera de rango, superficie sucia, falta de registros) se informa a su supervisor y se registra como no conformidad.
+- Si el desvío puede afectar la inocuidad del producto, se detiene la línea y se avisa de inmediato al Responsable de Calidad.
+- El producto afectado queda retenido e identificado hasta recibir la decisión de Calidad.
+
+9. RESIDUOS
+- Los residuos se separan por tipo y se retiran de las áreas de producción al finalizar cada turno.
+
+10. CONTACTO
+- Responsable de Calidad: calidad@alimentosdellitoral.example (lunes a viernes de 7 a 16 hs).
+- Fuera de ese horario, ante un riesgo de inocuidad, se avisa al supervisor de turno.

@@ -221,7 +221,7 @@ Devolvé siempre el objeto JSON con: accion, respuesta (mensaje breve para la pe
 
 ![Desvío registrado](capturas/03-ejecucion-desvio.png)
 
-![Derivación a Calidad](capturas/04-ejecucion-derivacion.png)
+![Derivación a Calidad](capturas/04-ejecucion-derivacion.PNG)
 
 ![Herramientas usadas por el agente](capturas/05-agente-herramientas.PNG)
 

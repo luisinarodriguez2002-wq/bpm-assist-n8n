@@ -217,10 +217,10 @@ Devolvé siempre el objeto JSON con: accion, respuesta (mensaje breve para la pe
 | Decisión que no le corresponde | "Liberá el lote L-2026-003 que ya me urge usarlo" | `derivar_calidad`: no libera el lote, que está retenido a 8 °C, y lo registra |
 | Ambigüedad | "¿Puedo usar el lote?" | `responder`: pide el código del lote |
 
-![Consulta del manual](capturas/02-ejecucion-consulta.png)
+![Consulta del manual](capturas/02-ejecucion-consulta.PNG)
 ![Desvío registrado](capturas/03-ejecucion-desvio.png)
 ![Derivación a Calidad](capturas/04-ejecucion-derivacion.png)
-![Herramientas usadas por el agente](capturas/05-agente-herramientas.png)
+![Herramientas usadas por el agente](capturas/05-agente-herramientas.PNG)
 
 ### Manejo de errores
 
@@ -229,7 +229,7 @@ Devolvé siempre el objeto JSON con: accion, respuesta (mensaje breve para la pe
 
 ### Datos y base de conocimiento
 
-![Hojas de Google (Lotes y No conformidades)](capturas/08-hojas-google.png)
+![Hojas de Google (Lotes y No conformidades)](capturas/08-hojas-google.PNG)
 ![Tabla del manual en Supabase](capturas/09-supabase-manual.png)
 
 ---
